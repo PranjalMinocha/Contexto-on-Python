@@ -1,5 +1,7 @@
 # Contexto — Follow the meaning
 
+**[Play the live demo](https://contexto-on-python.vercel.app/)**
+
 A semantic word guessing game using the project's original saved `all-MiniLM-L6-v2` embeddings. The web demo runs entirely in the browser: no backend, API keys, inference service, or server wake-up.
 
 ## Play locally
