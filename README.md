@@ -1,4 +1,4 @@
-# Contexto — Follow the meaning
+# Contexto — Semantic Word Game
 
 **[Play the live demo](https://contexto-on-python.vercel.app/)**
 
