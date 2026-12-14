@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a18">
+  <meta name="description" content="Find the secret word by meaning. A free semantic guessing game that runs entirely in your browser.">
+  <title>Contexto — Follow the meaning</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script><script defer src="game.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./">c<span>·</span></a><span>AN EXPERIMENT IN MEANING</span><button id="help" class="quiet">How to play ↗</button></header>
+<main>
+  <section class="intro"><p class="eyebrow">A LITTLE CURIOSITY GOES A LONG WAY</p><h1>Follow the<br><em>meaning.</em></h1><p class="description">One hidden word. Thousands of connections.<br>Get closer with every guess.</p></section>
+  <section class="game" aria-label="Word guessing game">
+    <div class="topline"><div class="tabs"><button id="daily" aria-pressed="true">Daily</button><button id="practice" aria-pressed="false">Practice</button></div><span id="puzzle-label"></span></div>
+    <div class="stats"><div><span>GUESSES</span><strong id="count">0</strong></div><div><span>BEST RANK</span><strong id="best">—</strong></div><div><span>THE GOAL</span><strong>#1</strong></div></div>
+    <form id="guess-form"><label for="guess">What's your next connection?</label><div class="input-row"><input id="guess" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="60" placeholder="Try a word…" required><button type="submit">Guess <span>↵</span></button></div></form>
+    <p id="message" role="status" aria-live="polite">Start anywhere. Try “water”, “music” or “home”.</p>
+    <div class="actions"><button id="hint" class="quiet">✦ Get a hint</button><button id="reveal" class="quiet">Reveal word</button><button id="next" class="quiet" hidden>Next puzzle →</button><button id="share" class="quiet" hidden>Copy result ↗</button></div>
+    <div class="results-heading"><span>YOUR CONNECTIONS</span><span>CLOSER → #1</span></div><ol id="history"></ol><div id="empty">Every word is a starting point.<br><span>Your guesses will appear here, closest first.</span></div>
+    <p class="note">Hints count as guesses. Progress stays on this device.</p>
+  </section>
+</main>
+<footer><span>Built with curiosity & sentence embeddings.</span><a href="https://github.com/PranjalMinocha/Contexto-on-Python" target="_blank" rel="noreferrer">Explore the code ↗</a></footer>
+<dialog id="instructions"><button id="close-help" class="quiet">Close ✕</button><h2>Think meaning,<br>not spelling.</h2><p>Guess the hidden word. Each word has a semantic similarity rank: <strong>#1 is the answer</strong>. Smaller numbers mean closer connections.</p><p>“Coffee” might lead you to “tea”, “cup” or “breakfast”. Experiment with themes and follow the ranks.</p><p>This independent project uses saved MiniLM embeddings and a curated bank of 30 puzzles. Daily puzzles rotate at midnight UTC and repeat after 30 days. Practice lets you explore the bank freely.</p><p>Everything runs in your browser. No account or AI API is needed. Answers are inspectable in the public game data.</p></dialog>
+<noscript>This game needs JavaScript enabled. It does not need an account or a server connection.</noscript>
+</body></html>
